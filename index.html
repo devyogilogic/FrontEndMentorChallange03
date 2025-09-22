@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+  href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit&display=swap"
+  rel="stylesheet">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  
+      *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .name-text{
+      font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: bold;
+  }
+
+    .container {
+      
+    width: 95vw;
+    height: 80vh;
+    background-color:  black;
+    
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 10px 30px 0 rgba(0, 0, 0, 0.15);
+    margin: auto;
+    margin-top: 5% ;
+    }
+    .profile_card {
+      display: flex;
+      flex-direction: column;
+      width: 250px;
+      height: 480px;
+      border-radius: 5px;
+      background-color: hsl(0, 0%, 12%);
+      align-items: center;
+      
+
+    }
+    .profile_image {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-top: 20px;
+    }
+    .profile_name {
+      color: white;
+      font-size: 20px;
+      font-weight: 600;
+      margin-top: 20px;
+      text-align: center;
+    }
+    .location-text{
+      color: hsl(75, 94%, 57%);
+      font-size: 12px;
+      font-weight: 400;
+      margin-top: 10px;
+      text-align: center;
+       font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  
+    }
+    .profile_description{
+      color: grey;
+      
+       text-align: center;
+       font-family: "Inter", sans-serif;
+       font-size: 12px;
+       font-weight: 400;
+       margin-top: 16px;
+       margin-bottom: 16px;
+       text-align: center;
+    }
+    .profile_links{
+      display: flex;
+      flex-direction: column;
+     
+      text-align: center;
+      margin-top: 16px;
+      text-decoration: none;
+      
+      margin-bottom: 16px;
+    }
+    .profile_link{
+      color: hsl(0, 0%, 100%);
+      background-color: hsl(0, 0%, 20%);
+      font-size: 12px;
+      font-weight: 400;
+      font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  text-decoration: none;
+      padding: 10px;
+      border-radius: 5px;
+      margin-top: 16px;
+      text-align: center;
+    }
+
+  </style>
+
+</head>
+<body>
+  <div class="container"> 
+<div class="profile_card">
+  <img  class="profile_image" src="./assets/images/avatar-jessica.jpeg" alt="profile_card">
+  <div class="profile_name_container">
+
+  <p class="profile_name name-text">Jessica Randall</p>
+  <p class="location-text">London, United Kingdom</p>
+  <p class="profile_description">"Front-end developer and avid reader."</p>
+<div class="profile_links">
+  <a href="#" class="profile_link">GitHub</a>
+  <a href="#" class="profile_link">Frontend Mentor</a>
+  <a href="#" class="profile_link">LinkedIn</a>
+  <a href="#" class="profile_link">Twitter</a>
+  <a href="#" class="profile_link">Instagram</a>
+</div>  
+</div>
+</div>
+
+  </div>
+
+  
+
+  
+  
+</body>
+</html>
